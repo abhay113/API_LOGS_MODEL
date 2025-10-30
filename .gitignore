@@ -1,0 +1,69 @@
+# Python cache and bytecode
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+venv/
+.venv/
+env/
+env/
+venv*/
+
+# Distribution / packaging
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# Pytest / coverage / mypy
+.pytest_cache/
+.coverage
+htmlcov/
+.tox/
+.mypy_cache/
+
+# IDE/editor
+.vscode/
+.idea/
+*.sublime-workspace
+*.sublime-project
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Logs and runtime files
+*.log
+logs/
+tmp/
+temp/
+
+# Data, artifacts and model files (don't commit large datasets or models)
+backend/models/saved_models/
+backend/data/*.csv
+notebooks/
+*.sqlite
+*.db
+*.h5
+*.pt
+*.bin
+
+# Secrets / env
+.env
+.env.*
+credentials.json
+secrets.json
+
+# Misc
+*.swp
+
+# Optional: lock files
+pip-log.txt
+
+# Keep README, source code, small examples and config files in repo
+
+# End of .gitignore
